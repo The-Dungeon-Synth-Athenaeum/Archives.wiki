@@ -215,5 +215,11 @@ Bellkeeper -|- artist -|- 2019-Present -|- All Instruments
 [Links]                                If on MA, link to profile 
 ```
 
-Spelling and capitalization are __EXTREMELY__ important. Please double check your pages or
+Spelling and capitalization are __EXTREMELY__ important. Please double-check your pages or
 they may not function correctly.
+
+## Images
+
+Please only submit after a page has been approved. Images can be added though pull requests. Please keep individual images under 300kb.
+
+ImageMagick can be used to do this easily with `$ mogrify -define jpeg:extent=300kb [image]`
