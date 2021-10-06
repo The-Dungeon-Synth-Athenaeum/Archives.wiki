@@ -33,8 +33,11 @@ of the specific page you would edit the info.txt file in that folder.
 | - info.txt
 | - logo.jpg
 | - Enchantment of the Ring/    <- One of their releases
-    | - info.txt
-    | - cover.jpg
+    | - releases/
+        | - release.txt
+        | - 1997N-A/ <- One of the album versions
+            | - info.txt
+            | - cover.jpg
 ```
 
 __artist/Secret Stairways/info.txt__
@@ -76,7 +79,7 @@ However, remember to still keep the name correct in the info.txt [ie. Secret Sta
 
 
 ## Album
-__artist/Secret Stairways/Enchantment of the Ring/info.txt__
+__artist/Secret Stairways/Enchantment of the Ring/releases/1997N-A/info.txt__
 ```
 [Name]
 Enchantment of the Ring -|- Secret Stairways    (Artist -|- Album)
@@ -96,10 +99,12 @@ cover.jpg
 This album was recorded in 1996/1997... 
 
 [Songs]                                         (In order)
+{A}                                             (Optional): Adds A to beginning of number to denote side
 What Lies Beyond the Door -|- 00:04:41          (Song Title -|- Length)
 Reflections on the Lake  -|- 00:03:13
 Eve of the Snow Queen -|- 00:02:52
 Lammas Tide -|- 00:03:45
+{B}                                              So all songs after this would be labeled B-side. (Up to D side supported)
 Collecting Primroses -|- 00:02:15
 Finvarra's Chessboard -|- 00:02:46
 Amongst the Waterlillies -|- 00:02:43
@@ -163,7 +168,7 @@ Splits utilize the same format as albums, except where noted.
 | - info.txt
 ```
 
-__split/In the Kingdom of Fog/info.txt__
+__split/In the Kingdom of Fog/releases/2021FGR017/info.txt__
 ```
 [Name]
 In the Kingdom of Fog -|- Fog Castle \-/ Foglord \-/ Fogweaver      (Album -|- Artists) Alphabetical order seperated by \-/
@@ -217,6 +222,15 @@ Bellkeeper -|- artist -|- 2019-Present -|- All Instruments
 
 Spelling and capitalization are __EXTREMELY__ important. Please double-check your pages or
 they may not function correctly.
+
+## Releases
+__artist/Bellkeeper/The First Flame of Lordran/releases/release.txt__
+```
+2019 -|- Dungeons Deep Records -|- Cassette -|- DDR026                 Date -|- Label -|- Format -|- Cat# [-|- Notes]
+2020 -|- Dungeons Deep Records -|- Cassette -|- DDR026 -|- Reissue
+```
+The release.txt file specifies what is displayed in the versions table of the album. Released are placed in .../releases/(Date)(Cat#) [ie. 2019DDR026, 2020N-A, etc.]. For any release that doesn't have a Cat# please use N-A in both the release.txt and folder name. The first folder alphabetically is the "default" version of that release. This may not match first entry on release.txt. To correct this Date should be specified as YEAR-MONTH-DAY with YEAR being the only requirement. Month and day are yours to use to add specificity to make one release appear ahead of another. If multiple releases occur on one day adding number to the end in the following format is acceptable: Date(2), Date(3), etc. 
+
 
 ## Images
 
