@@ -16,6 +16,7 @@ All database folders will generally contain the following files:
 | info.txt | The main file controlling the content of the page. Syntax varies slightly between page types. |
 | logo.jpg | An image specified in info.txt to be displayed on the page. Image names may vary depending on its contents. |
 | .search.txt | An automatically generated file used by the search engine. This file __should not__ be tampered with. | 
+| review.txt | Another auto-generated file | 
 
 
 
@@ -38,6 +39,12 @@ of the specific page you would edit the info.txt file in that folder.
         | - 1997N-A/ <- One of the album versions
             | - info.txt
             | - cover.jpg
+    | - reviews/
+        | - review.txt
+        | - 1/
+            | - info.txt <- A review
+        | - 2/
+            | - info.txt <- Another review
 ```
 
 __artist/Secret Stairways/info.txt__
@@ -86,7 +93,7 @@ Enchantment of the Ring -|- Secret Stairways    (Artist -|- Album)
 
 [Info]
 Full-Length                                     Type 
-1997                                            Release Date. M D, Y or M, Y or Y. Based upon first release. Digital or physical
+1997                                            Release Date. YYYY or YYYY-MM-DD if unsure about the day, use your best judgment
 Self-Released                                   Label Released. Self-Released or a label
 N/A                                             Cat#. N/A if none
 Cassette                                        Physical Format
@@ -96,6 +103,7 @@ Cassette                                        Physical Format
 cover.jpg                                       
 
 [Notes]                                         (Optional)
+-|- First Release                               [Optional] One line note to be displayed in the version table
 This album was recorded in 1996/1997... 
 
 [Songs]                                         (In order)
@@ -113,14 +121,13 @@ Onward, to Hy Breasail -|- 00:06:41
 
 [Lyrics]                                        (Optional)
 ({01})                                          Song Number. 
-Exanple lyrics                                  Lyrics. Reads linebreaks
+Example lyrics                                  Lyrics. Reads line breaks
 ({02})
 More example lyrics
 ```
 Notice that the albums are subfolders of their artists.
 
-Label information should be based upon first physical release ONLY. If no physical
-release is available then digital release information is permissible.
+Also take note that release folders are named: {DATE}{Cat#}. It's imperative that the contents of the info.txt and folder name match EXACTLY otherwise the folder will not be found.
 
 ## Label
 
@@ -164,8 +171,10 @@ OOS110 -|- Fief -|- V -|- Full-Length -|- 2019 -|- Cassette
 Splits utilize the same format as albums, except where noted.
 ```
 .../split/In The Kingdom Of Fog/
-| - cover.jpg
-| - info.txt
+| - releases/
+    | - 2021FGR017/
+        | - cover.jpg
+        | - info.txt
 ```
 
 __split/In the Kingdom of Fog/releases/2021FGR017/info.txt__
@@ -175,9 +184,9 @@ In the Kingdom of Fog -|- Fog Castle \-/ Foglord \-/ Fogweaver      (Album -|- A
 
 [Info]
 Split                           
-November 1st, 2020
+2020-11-01
 Fableglade Records
-FGR 017
+FGR017
 Cassette
 100
 
@@ -205,8 +214,8 @@ Tim Rowland
 
 [Info]
 United States                           Country from originally.
-?                                       Age. ? if unknown. Format: MM/DD/YYYY
-Male                                    Gender. Please use Male, Female, Other, or Unknown ONLY
+?                                       Age. ? if unknown. Format: YYYY-MM-DD
+Male                                    Gender. Please use Male, Female, Other, or Unknown **ONLY**
 
 [Notes]                                 (Optional)        
 
@@ -223,13 +232,17 @@ Bellkeeper -|- artist -|- 2019-Present -|- All Instruments
 Spelling and capitalization are __EXTREMELY__ important. Please double-check your pages or
 they may not function correctly.
 
-## Releases
-__artist/Bellkeeper/The First Flame of Lordran/releases/release.txt__
+## Reviews
+__artist/*/reviews/*/1/info.txt__
 ```
-2019 -|- Dungeons Deep Records -|- Cassette -|- DDR026                 Date -|- Label -|- Format -|- Cat# [-|- Notes]
-2020 -|- Dungeons Deep Records -|- Cassette -|- DDR026 -|- Reissue
+Otherworldly Dungeon Synth       Title
+2021-10-07                       Date
+TheFool                          Reviewer
+90                               Score
+=====
+Text of the review goes here. Line-breaks respected.
 ```
-The release.txt file specifies what is displayed in the versions table of the album. Released are placed in .../releases/(Date)(Cat#) [ie. 2019DDR026, 2020N-A, etc.]. For any release that doesn't have a Cat# please use N-A in both the release.txt and folder name. The first folder alphabetically is the "default" version of that release. This may not match first entry on release.txt. To correct this Date should be specified as YEAR-MONTH-DAY with YEAR being the only requirement. Month and day are yours to use to add specificity to make one release appear ahead of another. If multiple releases occur on one day adding number to the end in the following format is acceptable: Date(2), Date(3), etc. 
+Each review goes into a separate folder numbered 1 onward. (ie. first review goes in folder 1, second in 2 etc...)
 
 
 ## Images
