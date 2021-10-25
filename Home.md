@@ -233,7 +233,7 @@ Spelling and capitalization are __EXTREMELY__ important. Please double-check you
 they may not function correctly.
 
 ## Reviews
-__artist/*/reviews/*/1/info.txt__
+__artist/\*/\*/reviews/1/info.txt__
 ```
 Otherworldly Dungeon Synth       Title
 2021-10-07                       Date
