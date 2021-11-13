@@ -159,11 +159,7 @@ info@outofseasonlabel.com -|- mailto:info@outofseasonlabel.com
 label.webp                                      
 
 [Releases]                                                      Sorted by Cat#
-OOS21 -|- Fief -|- I -|- Full-Length -|- 2016 -|- Cassette      (Cat# -|- Artist -|- Album -|- Type -|- Year Released -|- Format)
-OOS34 -|- Fief -|- II -|- Full-Length -|- 2016 -|- Cassette
-OOS56 -|- Fief -|- III -|- Full-Length -|- 2017 -|- Cassette
-OOS75 -|- Fief -|- IV -|- Full-Length -|- 2018 -|- Cassette
-OOS110 -|- Fief -|- V -|- Full-Length -|- 2019 -|- Cassette
+               <- This is to be handled automatically by the system. Changes will be overwritten                
 ```
 
 ## Split
